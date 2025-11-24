@@ -1,0 +1,20 @@
+definition_version: 2
+entities:
+  06_load_excel_files:
+    type: notebook
+    identifier: <% fn.concat_ids(ctx.env.env_prefix, '06_load_excel_files') %>
+    query_warehouse: demo_wh
+    notebook_file: 06_load_excel_files/06_load_excel_files.ipynb
+    artifacts:
+    - 06_load_excel_files/06_load_excel_files.ipynb
+    - 06_load_excel_files/environment.yml
+  07_load_daily_city_metrics:
+    type: notebook
+    identifier: <% fn.concat_ids(ctx.env.env_prefix, '07_load_daily_city_metrics') %>
+    query_warehouse: demo_wh
+    notebook_file: 07_load_daily_city_metrics/07_load_daily_city_metrics.ipynb
+    artifacts:
+      - 07_load_daily_city_metrics/07_load_daily_city_metrics.ipynb
+      - 07_load_daily_city_metrics/environment.yml
+env:
+  env_prefix: uat_

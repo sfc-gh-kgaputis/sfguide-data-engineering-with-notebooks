@@ -3,11 +3,10 @@ channels:
   - https://repo.anaconda.com/pkgs/snowflake
   - nodefaults
 dependencies:
-  - python=3.9
+  - python=3.12
+  - snowflake-snowpark-python
   - pip
-  - openssl=1.1.1
   - pip:
     # Snowflake
     - snowflake-cli-labs
-    - snowflake-snowpark-python
     - snowflake
